@@ -1,0 +1,2 @@
+# BadiniStoreIPA
+repo kurdish
